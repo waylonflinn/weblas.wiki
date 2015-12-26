@@ -7,6 +7,8 @@
 * `export OMP_NUM_THREADS=8`
 
 ### weblas
+Version 0.6.0
+
 ```
 TAP version 13
 ok 1 128x128 . 128x128

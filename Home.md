@@ -3,6 +3,7 @@
 ## Cecil
 * `Intel® Core™ i7 CPU 860 @ 2.80GHz × 8` 
 * `GeForce GTX 970/PCIe/SSE2`
+* `OpenBLAS 0.2.8-6ubuntu1` (`apt-cache show libopenblas-dev`)
 * `export OMP_NUM_THREADS=8`
 
 ### Weblas

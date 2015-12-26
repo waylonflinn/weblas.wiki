@@ -3,6 +3,7 @@
 ## Cecil
 * `Intel® Core™ i7 CPU 860 @ 2.80GHz × 8` 
 * `GeForce GTX 970/PCIe/SSE2`
+* `export OMP_NUM_THREADS=8`
 
 ### Weblas
 ```

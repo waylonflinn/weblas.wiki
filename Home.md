@@ -40,8 +40,8 @@ ok 11 2048x2048 . 2048x2048
 ```
 
 ### numpy
-* Python 2.7.6 (python --version)
-* Numpy 1.8.2 (python -c "import numpy; print(numpy.__version__)")
+* Python 2.7.6 (`python --version`)
+* Numpy 1.8.2 (`python -c "import numpy; print(numpy.__version__)"`)
 
 ```
 TAP version 13

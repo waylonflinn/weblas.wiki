@@ -1,9 +1,9 @@
 # Benchmarks
 
 ## Cecil
-* `Intel® Core™ i7 CPU 860 @ 2.80GHz × 8` 
-* `GeForce GTX 970/PCIe/SSE2`
-* `OpenBLAS 0.2.8-6ubuntu1` (`apt-cache show libopenblas-dev`)
+* Intel® Core™ i7 CPU 860 @ 2.80GHz × 8
+* GeForce GTX 970/PCIe/SSE2
+* OpenBLAS 0.2.8-6ubuntu1 (`apt-cache show libopenblas-dev`)
 * `export OMP_NUM_THREADS=8`
 
 ### Weblas
@@ -40,6 +40,9 @@ ok 11 2048x2048 . 2048x2048
 ```
 
 ### Numpy
+* Python 2.7.6 (python --version)
+* Numpy 1.8.2 (python -c "import numpy; print(numpy.__version__)")
+
 ```
 TAP version 13
 ok 1 128x128 . 128.128

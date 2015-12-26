@@ -1,8 +1,8 @@
 # Benchmarks
 
 ## Cecil
-`Intel® Core™ i7 CPU 860 @ 2.80GHz × 8` 
-`GeForce GTX 970/PCIe/SSE2`
+* `Intel® Core™ i7 CPU 860 @ 2.80GHz × 8` 
+* `GeForce GTX 970/PCIe/SSE2`
 
 ### Weblas
 ```

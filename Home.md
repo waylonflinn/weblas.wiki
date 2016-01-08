@@ -76,7 +76,7 @@ ok 10 2048x2048 . 2048.2048
 # ok
 ```
 
-## Cecil (modified)
+## Cecil (mid-range graphics card)
 * GeForce GTX 465/PCIe/SSE2
 
 ### weblas

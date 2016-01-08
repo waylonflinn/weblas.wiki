@@ -77,6 +77,7 @@ ok 10 2048x2048 . 2048.2048
 ```
 
 ## Cecil (mid-range graphics card)
+Same configuration as above with a mid-range graphics card.
 * GeForce GTX 465/PCIe/SSE2
 
 ### weblas

@@ -4,6 +4,7 @@ Pipeline functionality helps improve performance by reducing memory transfers to
 ## Tensor
 Since pipeline mode allows reuse of existing data (without transferring out of GPU memory) a little explicit memory management is required. The `Tensor` object helps keep this simple.
 
+### constructor
 ```javascript
 
 /* create a data tensor (2-D only, right now) for use in pipeline functions 
@@ -20,6 +21,7 @@ var shape = [M, N];
 var t0 = weblas.pipeline.Tensor(shape, data);
 ```
 
+### transpose
 ```javascript
 /*  tranpose an existing Tensor and return the tranpose as a new Tensor, 
     optionally preserving the old one.
@@ -31,6 +33,7 @@ var t0 = weblas.pipeline.Tensor(shape, data);
 var t0T = t0.tranpose(keep);
 ```
 
+### reshape
 ```javascript
 /* reshape an existing Tensor and return the it as a new Tensor,
    optionally preserving the old one.
@@ -45,6 +48,7 @@ var shape = [M2, N2]
 var t1 = toT.reshape(shape, keep);
 ```
 
+### delete
 ```javascript
 /* delete a Tensor from GPU memory, when you're done with it.
  */

@@ -67,5 +67,6 @@ var t3 = weblas.pipeline.sgemm(alpha, t0, t1, beta, t2);
 
 When you're done with intermediate results call `Tensor.delete`.
 ```javascript
-t1.delete();
+t0.delete();
 ```
+Typically there will be one or two arguments that stay in memory long-term (that's why you're using pipeline mode, after all). Closing a browser tab or moving to a new page will typically delete these (when the WebGL context get's deleted). If you're doing a lot of dynamic stuff on a single page, you may need to manually call `delete` on these `Tensor` objects as well, when you're done with them.

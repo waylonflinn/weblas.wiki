@@ -49,9 +49,14 @@ Since the `Tensor` object stores information about shape, the shape related argu
 longer required.
 
 ```javascript
-t1 = weblas.pipeline.sscal(a, b, t0);
+var t1 = weblas.pipeline.sscal(a, b, t0);
 ```
 
 ```javascript
-t3 = weblas.pipeline.sgemm(alpha, t0, t1, beta, t2);
+var t3 = weblas.pipeline.sgemm(alpha, t0, t1, beta, t2);
+```
+
+When you're done with intermediate results call `delete`.
+```javascript
+t1.delete();
 ```

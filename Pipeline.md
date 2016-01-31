@@ -21,6 +21,27 @@ var shape = [M, N];
 var t0 = weblas.pipeline.Tensor(shape, data);
 ```
 
+### delete
+```javascript
+/* delete a Tensor from GPU memory, when you're done with it.
+ */
+t0.delete();
+```
+
+### transfer
+```javascript
+/* transfer the data from GPU memory, making it available to Javascript
+   code in a Float32Array.
+
+    keep - whether or not to keep the existing Tensor (by default
+           the existing tensor is deleted).
+
+ */
+var result = t0.tranfer(keep);
+
+var firstElement = result[0];
+```
+
 ### transpose
 ```javascript
 /*  tranpose an existing Tensor and return the tranpose as a new Tensor, 
@@ -48,12 +69,6 @@ var shape = [M2, N2]
 var t1 = toT.reshape(shape, keep);
 ```
 
-### delete
-```javascript
-/* delete a Tensor from GPU memory, when you're done with it.
- */
-t1.delete();
-```
 ## Operations
 Since the `Tensor` object stores information about shape, when accessing operations in pipeline mode the shape related arguments are no longer required.
 

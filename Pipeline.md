@@ -16,7 +16,17 @@ Since pipeline mode allows reuse of existing data (without transferring out of G
 
  */
 var shape = [M, N];
-var t0 = weblas.pipeline.Tensor(shape, data, transpose);
+var t0 = weblas.pipeline.Tensor(shape, data);
+```
+
+```javascript
+/*  tranpose an existing Tensor and return the tranpose as a new Tensor
+
+	keep  - whether or not to keep the existing Tensor (by default the existing
+		    tensor is deleted).
+
+ */
+var t0T = t0.tranpose(keep);
 ```
 
 ```
@@ -30,13 +40,6 @@ var t0 = weblas.pipeline.Tensor(shape, data);
 
 var keep = false;
 
-/*  tranpose an existing Tensor and return the tranpose as a new Tensor
-
-	keep  - whether or not to keep the existing Tensor (by default the existing
-		    tensor is deleted).
-
- */
-var t0T = t0.tranpose(keep);
 
 t1 = weblas.pipeline.sscal(M, N, a, b, t0);
 ```

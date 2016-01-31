@@ -56,7 +56,7 @@ var t1 = weblas.pipeline.sscal(a, b, t0);
 var t3 = weblas.pipeline.sgemm(alpha, t0, t1, beta, t2);
 ```
 
-When you're done with intermediate results call `delete`.
+When you're done with intermediate results call `Tensor.delete`.
 ```javascript
 t1.delete();
 ```

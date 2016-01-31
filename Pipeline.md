@@ -44,17 +44,14 @@ var t0T = t0.tranpose(keep);
 var shape = [M2, N2]
 var t1 = toT.reshape(shape, keep);
 ```
+## Operations
+Since the `Tensor` object stores information about shape, the shape related arguments to operations are no
+longer required.
+
+```javascript
+t1 = weblas.pipeline.sscal(a, b, t0);
 ```
-t1 = weblas.pipeline.sscal(M, N, a, b, t0);
 
-
-
-
-
-var t0 = weblas.pipeline.Tensor(shape, data);
-
-var keep = false;
-
-
-t1 = weblas.pipeline.sscal(M, N, a, b, t0);
+```javascript
+t3 = weblas.pipeline.sgemm(alpha, t0, t1, beta, t2);
 ```

@@ -51,8 +51,7 @@ var t1 = toT.reshape(shape, keep);
 t1.delete();
 ```
 ## Operations
-Since the `Tensor` object stores information about shape, the shape related arguments to operations are no
-longer required.
+Since the `Tensor` object stores information about shape, when accessing operations in pipeline mode the shape related arguments are no longer required.
 
 ```javascript
 var t1 = weblas.pipeline.sscal(a, b, t0);

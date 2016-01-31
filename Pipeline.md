@@ -44,6 +44,12 @@ var t0T = t0.tranpose(keep);
 var shape = [M2, N2]
 var t1 = toT.reshape(shape, keep);
 ```
+
+```javascript
+/* delete a Tensor from GPU memory, when you're done with it.
+ */
+t1.delete();
+```
 ## Operations
 Since the `Tensor` object stores information about shape, the shape related arguments to operations are no
 longer required.

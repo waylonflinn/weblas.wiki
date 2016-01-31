@@ -1,7 +1,9 @@
 # Pipeline
-This page documents the pipeline functionality of weblas.
+Pipeline functionality helps improve performance by reducing memory transfers to and from the GPU.
 
 ## Tensor
+Since pipeline mode allows reuse of existing data (without transferring out of GPU memory) a little explicit memory management is required. The `Tensor` object helps keep this simple.
+
 ```javascript
 var shape = [M, N];
 

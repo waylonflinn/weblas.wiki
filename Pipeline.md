@@ -69,4 +69,4 @@ When you're done with intermediate results call `Tensor.delete`.
 ```javascript
 t0.delete();
 ```
-Typically there will be one or two arguments that stay in memory long-term (that's why you're using pipeline mode, after all). Closing a browser tab or moving to a new page will typically delete these (when the WebGL context get's deleted). If you're doing a lot of dynamic stuff on a single page, you may need to manually call `delete` on these `Tensor` objects as well, when you're done with them.
+Typically there will be a few Tensor objects that stay in memory long-term (that's why you're using pipeline mode, after all). Closing a browser tab or moving to a new page will typically delete these (when the WebGL context get's deleted). However, if you're doing a lot of dynamic stuff on a single page, you may need to manually call `delete` on these `Tensor` objects as well, when you're done with them.

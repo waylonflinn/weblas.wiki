@@ -21,8 +21,8 @@ var t0 = weblas.pipeline.Tensor(shape, data);
 ```
 
 ```javascript
-/*  tranpose an existing Tensor and return the tranpose as a new Tensor, optionally
-    preserving the old one.
+/*  tranpose an existing Tensor and return the tranpose as a new Tensor, 
+    optionally preserving the old one.
 
     keep - whether or not to keep the existing Tensor (by default
            the existing tensor is deleted).

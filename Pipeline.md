@@ -6,7 +6,7 @@ Since pipeline mode allows reuse of existing data (without transferring out of G
 
 ```javascript
 
-/* create a data tensor for use in pipeline functions (2-D only)
+/* create a data tensor (2-D only, right now) for use in pipeline functions 
    this allocates, and optionally fills, memory on the GPU with data.
 
     M    - number of rows

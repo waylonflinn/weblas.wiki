@@ -20,7 +20,8 @@ var t0 = weblas.pipeline.Tensor(shape, data);
 ```
 
 ```javascript
-/*  tranpose an existing Tensor and return the tranpose as a new Tensor
+/*  tranpose an existing Tensor and return the tranpose as a new Tensor, optionally preserving
+    the old one.
 
 	keep  - whether or not to keep the existing Tensor (by default the existing
 		    tensor is deleted).
@@ -29,6 +30,18 @@ var t0 = weblas.pipeline.Tensor(shape, data);
 var t0T = t0.tranpose(keep);
 ```
 
+```
+/* reshape an existing Tensor and return the it as a new Tensor, optionally preserving
+   the old one.
+
+        shape - the new shape for the tensor, must have the same total element count
+                (that is, M2*N2 must be equal to M*N)
+	keep  - whether or not to keep the existing Tensor (by default the existing
+		    tensor is deleted).
+
+ */
+var shape = [M2, N2]
+var t1 = toT.reshape(shape, keep);
 ```
 t1 = weblas.pipeline.sscal(M, N, a, b, t0);
 

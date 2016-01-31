@@ -32,10 +32,10 @@ var t0T = t0.tranpose(keep);
 ```
 
 ```javascript
-/* reshape an existing Tensor and return the it as a new Tensor, optionally
-   preserving the old one.
+/* reshape an existing Tensor and return the it as a new Tensor,
+   optionally preserving the old one.
 
-    shape - the new shape for the tensor, must have the same total 
+    shape - the new shape for the tensor. must have the same total 
             element count (that is, M2*N2 must be equal to M*N)
     keep  - whether or not to keep the existing Tensor (by default
             the existing tensor is deleted).

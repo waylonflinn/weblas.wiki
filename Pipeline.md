@@ -9,10 +9,11 @@ Since pipeline mode allows reuse of existing data (without transferring out of G
 /* create a data tensor (2-D only, right now) for use in pipeline functions 
    this allocates, and optionally fills, memory on the GPU with data.
 
-    M    - number of rows
-    N    - number of columns
+    shape - shape of tensor [M, N]
+              M  - number of rows
+              N  - number of columns
     data - Float32Array of length M * N, containing initial data
-		   if `null` memory will be allocated but left empty.
+           if `null` memory will be allocated but left empty.
 
  */
 var shape = [M, N];
@@ -20,28 +21,29 @@ var t0 = weblas.pipeline.Tensor(shape, data);
 ```
 
 ```javascript
-/*  tranpose an existing Tensor and return the tranpose as a new Tensor, optionally preserving
-    the old one.
+/*  tranpose an existing Tensor and return the tranpose as a new Tensor, optionally
+    preserving the old one.
 
-	keep  - whether or not to keep the existing Tensor (by default the existing
-		    tensor is deleted).
+    keep - whether or not to keep the existing Tensor (by default
+           the existing tensor is deleted).
 
  */
 var t0T = t0.tranpose(keep);
 ```
 
-```
-/* reshape an existing Tensor and return the it as a new Tensor, optionally preserving
-   the old one.
+```javascript
+/* reshape an existing Tensor and return the it as a new Tensor, optionally
+   preserving the old one.
 
-        shape - the new shape for the tensor, must have the same total element count
-                (that is, M2*N2 must be equal to M*N)
-	keep  - whether or not to keep the existing Tensor (by default the existing
-		    tensor is deleted).
+    shape - the new shape for the tensor, must have the same total 
+            element count (that is, M2*N2 must be equal to M*N)
+    keep  - whether or not to keep the existing Tensor (by default
+            the existing tensor is deleted).
 
  */
 var shape = [M2, N2]
 var t1 = toT.reshape(shape, keep);
+```
 ```
 t1 = weblas.pipeline.sscal(M, N, a, b, t0);
 

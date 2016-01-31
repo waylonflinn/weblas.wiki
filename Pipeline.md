@@ -2,7 +2,7 @@
 This page documents the pipeline functionality of weblas.
 
 ## Tensor
-```
+```javascript
 var shape = [M, N];
 
 /* create a data tensor for use in pipeline functions (2-D only)

@@ -1,0 +1,38 @@
+# Pipeline
+This page documents the pipeline functionality of weblas.
+
+## Tensor
+```
+var shape = [M, N];
+
+/* create a data tensor for use in pipeline functions (2-D only)
+   this allocates, and optionally fills, memory on the GPU with data.
+
+    M    - number of rows
+    N    - number of columns
+    data - Float32Array of length M * N, containing initial data
+		   if `null` memory will be allocated but left empty.
+
+ */
+var t0 = weblas.pipeline.Tensor(shape, data, transpose);
+
+t1 = weblas.pipeline.sscal(M, N, a, b, t0);
+
+
+
+
+
+var t0 = weblas.pipeline.Tensor(shape, data);
+
+var keep = false;
+
+/*  tranpose an existing Tensor and return the tranpose as a new Tensor
+
+	keep  - whether or not to keep the existing Tensor (by default the existing
+		    tensor is deleted).
+
+ */
+var t0T = t0.tranpose(keep);
+
+t1 = weblas.pipeline.sscal(M, N, a, b, t0);
+```

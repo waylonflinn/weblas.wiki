@@ -68,7 +68,7 @@ var t0T = t0.tranpose(keep);
 
  */
 var shape = [M2, N2]
-var t1 = toT.reshape(shape, keep);
+var t1 = t0T.reshape(shape, keep);
 ```
 
 ## Operations

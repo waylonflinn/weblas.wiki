@@ -58,7 +58,7 @@ var t0T = t0.tranpose(keep);
 
 ### reshape
 ```javascript
-/* reshape an existing Tensor and return the it as a new Tensor,
+/* reshape an existing Tensor and return it as a new Tensor,
    optionally preserving the old one.
 
     shape - the new shape for the tensor. must have the same total 

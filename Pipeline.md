@@ -35,7 +35,7 @@ t0.delete();
 
     keep - whether or not to keep the data for the existing Tensor in GPU memory.
            by default the existing memory is freed and the Tensor can no longer
-           be used. set this to true, if you want to use this Tensor in later
+           be used. set this to true if you want to use this Tensor in later
            calculations, but need to inspect it's data now.
 
  */

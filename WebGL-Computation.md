@@ -1,4 +1,5 @@
 ## Setup
+This happens before any operations are called, when the library is loaded.
 
 * Set up a generic pass through vertex shader
 
@@ -7,6 +8,7 @@
 * Compile program for each operation
 
 ## Operation Call
+This happens when you call a specific operation.
 
 * Select the relevant precompiled program
 

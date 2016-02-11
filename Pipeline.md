@@ -79,6 +79,7 @@ var t1 = weblas.pipeline.sscal(a, b, t0);
 ```
 
 ```javascript
+// in pipeline mode the second slot (t1 here) must be transposed
 var t3 = weblas.pipeline.sgemm(alpha, t0, t1, beta, t2);
 ```
 
